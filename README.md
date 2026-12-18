@@ -10,7 +10,7 @@
 
 <!-- - 🏢 Product Engineer [**@Stratum-Labs**](https://www.github.com/stratum-labs), in New York, NY -->
 - 🛠️ I build with: `Python` `FastAPI`, `TypeScript` `React` , `Best tool for the job 😄` ...
-- 🔭 I'm currently working on [**Grit**](https://gritai.app)
+- 🔭 I'm currently working on [**JAC**](https://jac-dev.vercel.app)
 - ⚡ I enjoy gaming, movies, reading and spending time with family 👍
 - 👨‍💻 Find everything else on my website [**daquanjohnson.me**](https://daquanjohnson.me).
 
